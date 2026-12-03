@@ -1,0 +1,14 @@
+% IEA 15 MW offshore reference wind turbine (Gaertner et al., 2020)
+% Parameters read by runBEM. One "name = value" per line; % starts a comment.
+% The folder must also contain the blade file and a folder "Airfoils" with
+% one file per airfoil. Airfoil number k in the blade file (column BlAFID)
+% is the k-th file of the folder "Airfoils" in alphabetical order.
+
+name      = IEA 15 MW
+bladeFile = IEA-15-240-RWT_AeroDyn15_blade.dat   % blade geometry (AeroDyn format)
+B         = 3        % number of blades (-)
+Rhub      = 3.97     % hub radius (m)
+TSRopt    = 9        % optimal tip-speed ratio (-)
+RPMmin    = 5        % minimum rotor speed (rpm)
+RPMrated  = 7.56     % rated rotor speed (rpm)
+Prated    = 15e6     % rated aerodynamic power (W)

@@ -6,7 +6,7 @@ A minimal Blade Element Momentum (BEM) code in MATLAB.
 
 ## Summary
 
-A short, self-explaining MATLAB implementation of the steady Blade Element Momentum (BEM) theory, written for teaching wind turbine aerodynamics in the course [ENERGI210](https://www.uib.no/en/course/ENERGI210) at the University of Bergen (UiB).
+A short, self-explaining MATLAB implementation of the steady Blade Element Momentum (BEM) theory, written for teaching wind turbine aerodynamics in the course [ENERGI321](https://www.uib.no/en/course/ENERGI321) at the University of Bergen (UiB).
 
 The code computes the power, thrust and torque of a wind turbine rotor, and the coefficients $C_P$, $C_T$ and $C_Q$, for a given mean wind speed. It is inspired by AeroDyn (OpenFAST) but does not aim to reproduce it exactly. The goal is a compromise between realistic results and a code that students can read from top to bottom.
 

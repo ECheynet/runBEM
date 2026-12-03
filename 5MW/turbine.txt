@@ -1,0 +1,14 @@
+% NREL 5 MW reference wind turbine (Jonkman et al., 2009)
+% Parameters read by runBEM. One "name = value" per line; % starts a comment.
+% The folder must also contain the blade file and a folder "Airfoils" with
+% one file per airfoil. Airfoil number k in the blade file (column BlAFID)
+% is the k-th file of the folder "Airfoils" in alphabetical order.
+
+name      = NREL 5 MW
+bladeFile = NRELOffshrBsline5MW_AeroDyn_blade.dat   % blade geometry (AeroDyn format)
+B         = 3        % number of blades (-)
+Rhub      = 1.5      % hub radius (m)
+TSRopt    = 7.55     % optimal tip-speed ratio (-)
+RPMmin    = 6.9      % minimum rotor speed (rpm)
+RPMrated  = 12.1     % rated rotor speed (rpm)
+Prated    = 5e6      % rated aerodynamic power (W)
